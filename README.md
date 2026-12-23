@@ -3,6 +3,13 @@
 Лабораторная работа № 2 по дисциплине «Проектирование web-сайтов».
 Программа обрабатывает оценки пяти студентов и выводит результаты в консоль.
 
+## Материалы для проверки
+
+- [Скачать отчёт в Word с титульным листом МТИ](https://github.com/Decakeee/mti-web-lab02/raw/refs/heads/main/lab02.docx)
+- [Главный файл программы](main.js) и [четыре модуля](modules/)
+- [История коммитов](https://github.com/Decakeee/mti-web-lab02/commits/main/)
+- [Слияние личной ветки с develop](https://github.com/Decakeee/mti-web-lab02/pull/1) и [перенос из develop в main](https://github.com/Decakeee/mti-web-lab02/pull/2)
+
 ## Запуск
 
 Откройте терминал в папке с `main.js`. Нужен Node.js с поддержкой
